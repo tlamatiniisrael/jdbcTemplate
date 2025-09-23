@@ -35,6 +35,27 @@
             <version>2.2.224</version>
         </dependency>
 
+        <!-- Java Parser para analizar clases -->
+        <dependency>
+            <groupId>com.github.javaparser</groupId>
+            <artifactId>javaparser-core</artifactId>
+            <version>3.25.9</version>
+        </dependency>
+
+        <!-- Templating -->
+        <dependency>
+            <groupId>org.apache.velocity</groupId>
+            <artifactId>velocity-engine-core</artifactId>
+            <version>2.3</version>
+        </dependency>
+
+        <!-- Utilerías -->
+        <dependency>
+            <groupId>org.slf4j</groupId>
+            <artifactId>slf4j-simple</artifactId>
+            <version>2.0.9</version>
+        </dependency>
+
         <!-- JUnit for testing -->
         <dependency>
             <groupId>org.junit.jupiter</groupId>
@@ -64,7 +85,8 @@
                     <archive>
                         <manifest>
                             <addClasspath>true</addClasspath>
-                            <mainClass>org.diad.jdbc.example.TransactionExample</mainClass>
+                            <!--<mainClass>org.diad.jdbc.example.TransactionExample</mainClass>-->
+                            <mainClass>com.example.daogenerator.DaoGenerator</mainClass>
                         </manifest>
                     </archive>
                 </configuration>
